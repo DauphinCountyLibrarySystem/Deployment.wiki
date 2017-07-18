@@ -1,1 +1,2 @@
-# DCLS Deployment Script 
+# DCLS Deployment Script
+ The DCLS Deployment Script is the program used to configure and deploy new computers to the DCLS domain. The goal of the project is to create a simple, easy to use tool that can be used by the staff here to easily deploy computers with as little interaction as possible. 
